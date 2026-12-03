@@ -20,7 +20,7 @@ Reported results for the versions and TVs tested.
   </thead>
   <tbody>
     <tr>
-      <td rowspan="3" valign="top"><a href="https://github.com/pearlxcore/YouTube-TV-NoAds/releases/tag/v7.30.301">7.30.301</a></td>
+      <td rowspan="4" valign="top"><a href="https://github.com/pearlxcore/YouTube-TV-NoAds/releases/tag/v7.30.301">7.30.301</a></td>
       <td>Hisense 55U8N</td><td>-</td>
       <td>Working</td>
     </tr>
@@ -30,6 +30,10 @@ Reported results for the versions and TVs tested.
     </tr>
     <tr>
       <td>TCL P8L</td><td>14</td>
+      <td>Working</td>
+    </tr>
+    <tr>
+      <td>Xiaomi Smart Projector L1</td><td>-</td>
       <td>Working</td>
     </tr>
     <tr>

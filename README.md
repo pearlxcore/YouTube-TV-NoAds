@@ -20,12 +20,16 @@ Reported results for the versions and TVs tested.
   </thead>
   <tbody>
     <tr>
-      <td rowspan="5" valign="top"><a href="https://github.com/pearlxcore/YouTube-TV-NoAds/releases/tag/v7.30.301">7.30.301</a></td>
+      <td rowspan="6" valign="top"><a href="https://github.com/pearlxcore/YouTube-TV-NoAds/releases/tag/v7.30.301">7.30.301</a></td>
       <td>Hisense 55U8N</td><td>-</td>
       <td>Working</td>
     </tr>
     <tr>
       <td>Sony Bravia X90H</td><td>12</td>
+      <td>Working</td>
+    </tr>
+    <tr>
+      <td>Sony XR-55X90S/BRAVIA 4K VH21</td><td>12</td>
       <td>Working</td>
     </tr>
     <tr>

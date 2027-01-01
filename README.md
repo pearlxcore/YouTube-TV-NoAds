@@ -2,6 +2,9 @@
 
 <img width="320" height="320" alt="noads_icon-source" src="https://github.com/user-attachments/assets/02025e7c-be92-433f-b971-d95aa0535042" />
 
+[![Github All Releases](https://img.shields.io/github/downloads/pearlxcore/YouTube-TV-NoAds/total.svg)](https://github.com/pearlxcore/YouTube-TV-NoAds/releases/latest)
+[![License](https://img.shields.io/github/license/pearlxcore/YouTube-TV-NoAds.svg)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/pearlxcore/YouTube-TV-NoAds.svg)](https://github.com/pearlxcore/YouTube-TV-NoAds)
 
 YouTube Android TV with ad-filter patches, the original interface, and its own TV tile.
 
